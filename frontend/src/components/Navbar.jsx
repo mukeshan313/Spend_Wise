@@ -29,7 +29,7 @@ export default function Navbar({ onMenuClick }) {
           <div className="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
             <span className="text-white font-bold text-sm">S</span>
           </div>
-          <span className="font-bold text-lg text-blue-600 dark:text-blue-400">SpendWise</span>
+          <span className="font-bold text-lg text-blue-600 dark:text-blue-400">CashCompass</span>
         </div>
       </div>
 

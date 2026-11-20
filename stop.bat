@@ -1,9 +1,9 @@
 @echo off
-title SpendWise - Stop
+title CashCompass - Stop
 color 0C
 
 echo ============================================
-echo         SpendWise - Stopping App
+echo         CashCompass - Stopping App
 echo ============================================
 echo.
 

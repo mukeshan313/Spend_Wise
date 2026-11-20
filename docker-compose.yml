@@ -3,10 +3,10 @@ version: '3.8'
 services:
   mysql:
     image: mysql:8.0
-    container_name: spendwise-mysql
+    container_name: cashcompass-mysql
     environment:
       MYSQL_ROOT_PASSWORD: root
-      MYSQL_DATABASE: spendwise
+      MYSQL_DATABASE: cashcompass
     ports:
       - "3306:3306"
     volumes:
@@ -18,14 +18,14 @@ services:
 
   backend:
     build: ./backend
-    container_name: spendwise-backend
+    container_name: cashcompass-backend
     ports:
       - "8080:8080"
     environment:
-      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/spendwise?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+      SPRING_DATASOURCE_URL: jdbc:mysql://mysql:3306/cashcompass?createDatabaseIfNotExist=true&useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
       SPRING_DATASOURCE_USERNAME: root
       SPRING_DATASOURCE_PASSWORD: Admin@12345
-      JWT_SECRET: SpendWise2024SecretKeyForJWTTokenGenerationMustBe256BitsLong!
+      JWT_SECRET: CashCompass2024SecretKeyForJWTTokenGenerationMustBe256BitsLong!
       JWT_EXPIRATION: 86400000
       CORS_ALLOWED_ORIGINS: http://localhost:5173
     depends_on:
@@ -34,7 +34,7 @@ services:
 
   frontend:
     build: ./frontend
-    container_name: spendwise-frontend
+    container_name: cashcompass-frontend
     ports:
       - "5173:80"
     depends_on:

@@ -61,4 +61,11 @@ public interface ExpenseRepository extends JpaRepository<Expense, Long> {
            "WHERE e.user.id = :userId AND e.date >= :since " +
            "GROUP BY e.date ORDER BY e.date ASC")
     List<Object[]> dailyTotals(@Param("userId") Long userId, @Param("since") LocalDate since);
+
+    // All expenses in a given month, ordered by amount desc (for monthly report)
+    @Query("SELECT e FROM Expense e WHERE e.user.id = :userId " +
+           "AND FUNCTION('DATE_FORMAT', e.date, '%Y-%m') = :month " +
+           "ORDER BY e.amount DESC")
+    List<Expense> findByUserIdAndMonthOrderByAmountDesc(@Param("userId") Long userId,
+                                                        @Param("month") String month);
 }

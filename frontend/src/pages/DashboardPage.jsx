@@ -8,6 +8,7 @@ import {
 } from 'recharts'
 import toast from 'react-hot-toast'
 import PredictionCard from '../components/PredictionCard'
+import GoalPredictorCard from '../components/GoalPredictorCard'
 
 const CATEGORY_COLORS = {
   FOOD: '#3b82f6',
@@ -205,8 +206,11 @@ export default function DashboardPage() {
         </div>
       )}
 
-      {/* Balance Predictor */}
+      {/* Monthly Survival Predictor */}
       <PredictionCard />
+
+      {/* Goal-Based Savings Predictor */}
+      <GoalPredictorCard />
     </div>
   )
 }

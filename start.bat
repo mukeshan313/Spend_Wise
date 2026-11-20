@@ -1,9 +1,9 @@
 @echo off
-title SpendWise Launcher
+title CashCompass Launcher
 color 0A
 
 echo ============================================
-echo         SpendWise - Starting App
+echo         CashCompass - Starting App
 echo ============================================
 echo.
 
@@ -19,7 +19,7 @@ echo.
 
 :: Step 2 - Start Backend in new window
 echo [2/3] Starting Backend (Spring Boot)...
-start "SpendWise Backend" cmd /k "cd /d C:\Project_spendwise\backend && mvn spring-boot:run"
+start "CashCompass Backend" cmd /k "cd /d C:\Project_CashCompass\backend && mvn spring-boot:run"
 echo       Backend starting at http://localhost:8080
 echo       (wait ~15 seconds for it to fully load)
 echo.
@@ -27,7 +27,7 @@ echo.
 :: Step 3 - Wait for backend then start Frontend
 echo [3/3] Starting Frontend (React + Vite)...
 timeout /t 15 /nobreak >nul
-start "SpendWise Frontend" cmd /k "cd /d C:\Project_spendwise\frontend && npm run dev"
+start "CashCompass Frontend" cmd /k "cd /d C:\Project_CashCompass\frontend && npm run dev"
 echo       Frontend starting at http://localhost:5173
 echo.
 
@@ -38,7 +38,7 @@ start http://localhost:5173
 
 echo.
 echo ============================================
-echo   SpendWise is running!
+echo   CashCompass is running!
 echo   Frontend : http://localhost:5173
 echo   Backend  : http://localhost:8080
 echo ============================================

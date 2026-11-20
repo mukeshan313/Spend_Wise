@@ -43,7 +43,7 @@ export default function SignupPage() {
           <div className="inline-flex items-center justify-center w-14 h-14 bg-blue-600 rounded-2xl mb-4">
             <span className="text-white font-bold text-2xl">S</span>
           </div>
-          <h1 className="text-3xl font-bold text-gray-900 dark:text-white">SpendWise</h1>
+          <h1 className="text-3xl font-bold text-gray-900 dark:text-white">CashCompass</h1>
           <p className="text-gray-500 dark:text-gray-400 mt-1">Create your account</p>
         </div>
 

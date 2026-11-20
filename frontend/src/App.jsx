@@ -11,6 +11,10 @@ import ExpensesPage from './pages/ExpensesPage'
 import AddExpensePage from './pages/AddExpensePage'
 import BudgetPage from './pages/BudgetPage'
 import AnalyticsPage from './pages/AnalyticsPage'
+import GoalsPage from './pages/GoalsPage'
+import ReportsPage from './pages/ReportsPage'
+import GroupsPage from './pages/GroupsPage'
+import GroupDetailPage from './pages/GroupDetailPage'
 
 export default function App() {
   return (
@@ -33,6 +37,10 @@ export default function App() {
                 <Route path="/expenses/edit/:id" element={<AddExpensePage />} />
                 <Route path="/budgets" element={<BudgetPage />} />
                 <Route path="/analytics" element={<AnalyticsPage />} />
+                <Route path="/goals" element={<GoalsPage />} />
+                <Route path="/reports" element={<ReportsPage />} />
+                <Route path="/groups" element={<GroupsPage />} />
+                <Route path="/groups/:id" element={<GroupDetailPage />} />
               </Route>
             </Route>
 
